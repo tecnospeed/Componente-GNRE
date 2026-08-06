@@ -1,4 +1,10 @@
-﻿## [7.1.40.59]
+﻿## [7.1.40.61]
+
+**Novidades**
+
+* [ODSML-32510](http://odoo.tecnospeed.local/odoo/project/40/tasks/32510) - Compatibilizado o componente GNRe para suportar CNPJ e chave alfanuméricos
+
+## [7.1.40.59]
 
 **Novidades**
 
@@ -143,6 +149,7 @@ DSP4G-775 - integração por arquivo no formato JSON pelo novo metodo [Converter
              OBS 1: O lote deverá conter xmls da mesma versão (vm100 ou vm200) e tipo (Nacional, ES ou RJ).
              OBS 2: Retornaremos erro caso o lote de xmls esteja fora do padrão indicado na OBS 1.
  - DCIT-953 - Tratamento de retorno de erro faultstring no envio para ES.
+
 
 
 
