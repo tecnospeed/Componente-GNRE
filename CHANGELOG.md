@@ -1,4 +1,15 @@
-﻿## [7.1.40.61]
+﻿## [8.1.0.5]
+
+**Novidades**
+
+* [ODSML-36934](http://odoo.tecnospeed.local/odoo/project/40/tasks/36934) - Adicionada a propriedade DadosPFX para utilizar o certificado A1 em base64, somente em memória (requer HttpLibs com sbb)
+
+
+**Correções**
+
+* [ODSML-34085](http://odoo.tecnospeed.local/odoo/project/40/tasks/34085) - Corrigida a geração do XML da GNRE para considerar o valor principal informado no TX2 complementar, garantindo que a guia seja gerada com o valor enviado.
+
+## [7.1.40.61]
 
 **Novidades**
 
@@ -149,6 +160,7 @@ DSP4G-775 - integração por arquivo no formato JSON pelo novo metodo [Converter
              OBS 1: O lote deverá conter xmls da mesma versão (vm100 ou vm200) e tipo (Nacional, ES ou RJ).
              OBS 2: Retornaremos erro caso o lote de xmls esteja fora do padrão indicado na OBS 1.
  - DCIT-953 - Tratamento de retorno de erro faultstring no envio para ES.
+
 
 
 
